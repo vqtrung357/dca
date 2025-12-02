@@ -1,4 +1,5 @@
-import { Repeat, Twitter, Github } from "lucide-react";
+import { Twitter, Github } from "lucide-react";
+import { Logo } from "@/components/dca/logo";
 
 // A simple Discord icon component
 const Discord = (props: React.SVGProps<SVGSVGElement>) => (
@@ -37,7 +38,7 @@ export const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="flex flex-col gap-4">
             <a href="#" className="flex items-center gap-2">
-              <Repeat className="h-6 w-6 text-primary" />
+              <Logo className="h-6 w-6 text-primary" />
               <span className="text-lg font-semibold text-white">DCA Strategy</span>
             </a>
             <p className="text-sm text-slate-400">
