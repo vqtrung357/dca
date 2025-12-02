@@ -15,6 +15,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "DCA STRATEGY | Automated Crypto Investing",
   description: "Automate your crypto dollar-cost averaging strategy with our non-custodial protocol.",
+  icons: {
+    icon: "/logo.svg",
+  },
 };
 
 export default function RootLayout({
