@@ -1,12 +1,27 @@
-import { MadeWithDyad } from "@/components/made-with-dyad";
+import { Navigation } from "@/components/dca/navigation";
+import { Hero } from "@/components/dca/hero";
+import { StatsBar } from "@/components/dca/stats-bar";
+import { Features } from "@/components/dca/features";
+import { HowItWorks } from "@/components/dca/how-it-works";
+import { Pricing } from "@/components/dca/pricing";
+import { Faq } from "@/components/dca/faq";
+import { FinalCta } from "@/components/dca/final-cta";
+import { Footer } from "@/components/dca/footer";
 
-export default function Home() {
+export default function DcaLandingPage() {
   return (
-    <div className="grid grid-rows-[1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 sm:p-20 font-[family-name:var(--font-geist-sans)]">
-      <main className="flex flex-col gap-8 row-start-1 items-center sm:items-start">
-        <h1>Blank page</h1>
+    <div className="bg-background min-h-screen">
+      <Navigation />
+      <main>
+        <Hero />
+        <StatsBar />
+        <Features />
+        <HowItWorks />
+        <Pricing />
+        <Faq />
+        <FinalCta />
       </main>
-      <MadeWithDyad />
+      <Footer />
     </div>
   );
 }
