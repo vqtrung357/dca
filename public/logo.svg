@@ -1,0 +1,39 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <!-- Tree trunk -->
+  <rect x="90" y="120" width="20" height="50" fill="#78350f" rx="2"/>
+  
+  <!-- Roots -->
+  <path d="M 95 170 Q 85 175 75 180" stroke="#78350f" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M 105 170 Q 115 175 125 180" stroke="#78350f" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M 100 170 L 100 185" stroke="#78350f" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Bottom leaves (larger) -->
+  <circle cx="100" cy="115" r="28" fill="#10b981" opacity="0.9"/>
+  <circle cx="75" cy="125" r="25" fill="#059669" opacity="0.9"/>
+  <circle cx="125" cy="125" r="25" fill="#059669" opacity="0.9"/>
+  
+  <!-- Middle leaves -->
+  <circle cx="100" cy="85" r="24" fill="#10b981" opacity="0.95"/>
+  <circle cx="80" cy="95" r="20" fill="#047857" opacity="0.9"/>
+  <circle cx="120" cy="95" r="20" fill="#047857" opacity="0.9"/>
+  
+  <!-- Top leaves (smallest, representing growth) -->
+  <circle cx="100" cy="60" r="18" fill="#10b981"/>
+  <circle cx="88" cy="70" r="15" fill="#059669"/>
+  <circle cx="112" cy="70" r="15" fill="#059669"/>
+  
+  <!-- Growth sprout at top -->
+  <circle cx="100" cy="45" r="8" fill="#22c55e"/>
+  <circle cx="95" cy="50" r="6" fill="#4ade80" opacity="0.8"/>
+  <circle cx="105" cy="50" r="6" fill="#4ade80" opacity="0.8"/>
+  
+  <!-- Upward arrow integrated into tree (representing DCA growth) -->
+  <path d="M 100 140 L 100 90" stroke="#f97316" stroke-width="3" fill="none" opacity="0.7"/>
+  <path d="M 100 90 L 95 95 M 100 90 L 105 95" stroke="#f97316" stroke-width="3" fill="none" opacity="0.7" stroke-linecap="round"/>
+  
+  <!-- Coins/leaves falling (representing DCA investments) -->
+  <circle cx="65" cy="110" r="4" fill="#f97316" opacity="0.8"/>
+  <circle cx="135" cy="115" r="4" fill="#f97316" opacity="0.8"/>
+  <circle cx="70" cy="80" r="3.5" fill="#fb923c" opacity="0.7"/>
+  <circle cx="130" cy="85" r="3.5" fill="#fb923c" opacity="0.7"/>
+</svg>
