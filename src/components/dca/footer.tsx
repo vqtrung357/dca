@@ -1,4 +1,4 @@
-import { TrendingUp, Twitter, Github } from "lucide-react";
+import { Repeat, Twitter, Github } from "lucide-react";
 
 // A simple Discord icon component
 const Discord = (props: React.SVGProps<SVGSVGElement>) => (
@@ -37,7 +37,7 @@ export const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           <div className="flex flex-col gap-4">
             <a href="#" className="flex items-center gap-2">
-              <TrendingUp className="h-6 w-6 text-primary" />
+              <Repeat className="h-6 w-6 text-primary" />
               <span className="text-lg font-semibold text-white">DCA Strategy</span>
             </a>
             <p className="text-sm text-slate-400">
