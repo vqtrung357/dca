@@ -39,7 +39,7 @@ export const Footer = () => {
           <div className="flex flex-col gap-4">
             <a href="#" className="flex items-center gap-2">
               <Logo className="h-6 w-6 text-primary" />
-              <span className="text-lg font-semibold text-white">DCA Strategy</span>
+              <span className="text-lg font-semibold text-white">DCA STRATEGY</span>
             </a>
             <p className="text-sm text-slate-400">
               Automate your crypto investments with our non-custodial DCA protocol.
@@ -70,7 +70,7 @@ export const Footer = () => {
       </div>
       <div className="border-t border-white/10 py-6">
         <div className="container mx-auto px-4 md:px-6 text-center text-sm text-slate-500">
-          © {new Date().getFullYear()} DCA Strategy. All rights reserved.
+          © {new Date().getFullYear()} DCA STRATEGY. All rights reserved.
         </div>
       </div>
     </footer>

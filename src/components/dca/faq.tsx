@@ -7,14 +7,14 @@ import {
 
 const faqs = [
   {
-    question: "How does DCA Strategy work?",
+    question: "How does DCA STRATEGY work?",
     answer:
       "Our protocol uses audited smart contracts to automatically execute trades on your behalf based on your pre-set strategy. You connect your wallet, define your DCA plan (token, amount, frequency), and our system handles the rest.",
   },
   {
     question: "Is my crypto safe?",
     answer:
-      "Yes. DCA Strategy is non-custodial, meaning you always retain full control of your funds in your own wallet. Our smart contracts have been professionally audited to ensure the highest level of security.",
+      "Yes. DCA STRATEGY is non-custodial, meaning you always retain full control of your funds in your own wallet. Our smart contracts have been professionally audited to ensure the highest level of security.",
   },
   {
     question: "What networks do you support?",

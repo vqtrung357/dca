@@ -53,7 +53,7 @@ export const Features = () => {
       <div className="container mx-auto px-4 md:px-6">
         <div className="text-center max-w-3xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold text-white">
-            Why Choose DCA Strategy
+            Why Choose DCA STRATEGY
           </h2>
           <p className="mt-4 text-lg text-slate-300">
             Our protocol is designed from the ground up for security,

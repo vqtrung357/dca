@@ -11,7 +11,7 @@ export const Navigation = () => {
       <div className="container mx-auto flex h-16 items-center justify-between px-4 md:px-6">
         <a href="#" className="flex items-center gap-2">
           <Logo className="h-6 w-6 text-primary" />
-          <span className="text-lg font-semibold text-white">DCA Strategy</span>
+          <span className="text-lg font-semibold text-white">DCA STRATEGY</span>
         </a>
         <div className="hidden items-center gap-6 md:flex">
           {navLinks.map((link) => (
