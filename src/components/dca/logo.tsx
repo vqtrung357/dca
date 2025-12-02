@@ -13,9 +13,9 @@ export const Logo = (props: React.SVGProps<SVGSVGElement>) => (
         strokeLinejoin="round"
         {...props}
     >
-        <path d="M2 22h20" />
-        <path d="M12 22V8" />
-        <path d="M12 8a4 4 0 0 0-4 4" />
-        <path d="M12 8a4 4 0 0 1 4 4" />
+        {/* A stylized 'D' and 'C' combined into one shape */}
+        <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12" />
+        {/* A stylized 'A' represented by a triangle inside */}
+        <path d="M7 16h10L12 6 7 16z" />
     </svg>
 );
